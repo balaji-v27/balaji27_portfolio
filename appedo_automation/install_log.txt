@@ -1,0 +1,44 @@
+﻿Collecting playwright
+  Using cached playwright-1.57.0-py3-none-win_amd64.whl (36.6 MB)
+Collecting pyee<14,>=13
+  Using cached pyee-13.0.0-py3-none-any.whl (15 kB)
+Collecting greenlet<4.0.0,>=3.1.1
+  Using cached greenlet-3.3.0-cp310-cp310-win_amd64.whl (300 kB)
+Collecting typing-extensions
+  Using cached typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Installing collected packages: typing-extensions, pyee, greenlet, playwright
+py :   WARNING: The script 
+playwright.exe is installed 
+in 'C:\Users\Balaj\AppData\L
+ocal\Programs\Python\Python3
+10\Scripts' which is not on 
+PATH.
+At line:1 char:1
++ py -m pip install 
+playwright 2>&1 | Out-File 
+-Encoding utf8 install_l ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (  WAR  
+  NING: The ...is not on    
+ PATH.:String) [], Remot    
+eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+  Consider adding this 
+directory to PATH or, if 
+you prefer to suppress this 
+warning, use 
+--no-warn-script-location.
+Successfully installed greenlet-3.3.0 playwright-1.57.0 pyee-13.0.0 typing-extensions-4.15.0
+WARNING: You are using pip 
+version 21.2.4; however, 
+version 25.3 is available.
+You should consider 
+upgrading via the 'C:\Users\
+Balaj\AppData\Local\Programs
+\Python\Python310\python.exe
+ -m pip install --upgrade 
+pip' command.

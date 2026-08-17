@@ -1,0 +1,27 @@
+﻿Package    Version
+---------- -------
+pip        21.2.4
+setuptools 58.1.0
+py : WARNING: You are using 
+pip version 21.2.4; 
+however, version 25.3 is 
+available.
+At line:1 char:1
++ py -m pip list 2>&1 | 
+Out-File -Encoding utf8 
+pip_list.txt
++ ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (WARNI  
+  NG: You ar...3 is avail   
+ able.:String) [], Remot    
+eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+You should consider 
+upgrading via the 'C:\Users\
+Balaj\AppData\Local\Programs
+\Python\Python310\python.exe
+ -m pip install --upgrade 
+pip' command.

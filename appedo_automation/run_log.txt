@@ -1,0 +1,107 @@
+﻿py : Traceback (most recent 
+call last):
+At line:1 char:1
++ py launch_site.py 2>&1 | 
+Out-File -Encoding utf8 
+run_log.txt
++ ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (Trace  
+  back (most recent call    
+ last)::String) [], Remo    
+teException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+  File "C:\Users\Balaj\.gemi
+ni\antigravity\scratch\apped
+o_automation\launch_site.py"
+, line 17, in run
+    page.get_by_text("Studen
+t").click()
+  File "C:\Users\Balaj\AppDa
+ta\Local\Programs\Python\Pyt
+hon310\lib\site-packages\pla
+ywright\sync_api\_generated.
+py", line 15637, in click
+    self._sync(
+  File "C:\Users\Balaj\AppDa
+ta\Local\Programs\Python\Pyt
+hon310\lib\site-packages\pla
+ywright\_impl\_sync_base.py"
+, line 115, in _sync
+    return task.result()
+  File "C:\Users\Balaj\AppDa
+ta\Local\Programs\Python\Pyt
+hon310\lib\site-packages\pla
+ywright\_impl\_locator.py", 
+line 162, in click
+    return await self._frame
+._click(self._selector, 
+strict=True, **params)
+  File "C:\Users\Balaj\AppDa
+ta\Local\Programs\Python\Pyt
+hon310\lib\site-packages\pla
+ywright\_impl\_frame.py", 
+line 566, in _click
+    await 
+self._channel.send("click", 
+self._timeout, 
+locals_to_params(locals()))
+  File "C:\Users\Balaj\AppDa
+ta\Local\Programs\Python\Pyt
+hon310\lib\site-packages\pla
+ywright\_impl\_connection.py
+", line 69, in send
+    return await self._conne
+ction.wrap_api_call(
+  File "C:\Users\Balaj\AppDa
+ta\Local\Programs\Python\Pyt
+hon310\lib\site-packages\pla
+ywright\_impl\_connection.py
+", line 559, in 
+wrap_api_call
+    raise 
+rewrite_error(error, 
+f"{parsed_st['apiName']}: 
+{error}") from None
+playwright._impl._errors.Err
+or: Locator.click: Error: 
+strict mode violation: 
+get_by_text("Student") 
+resolved to 3 elements:
+    1) <span _ngcontent-ng-c
+3734296934="">Student/Staff 
+Services Portal</span> aka 
+get_by_text("Student/Staff 
+Services Portal")
+    2) <mat-label _ngcontent
+-ng-c3734296934="">Student 
+Login (LDAP)</mat-label> 
+aka get_by_role("button", 
+name="Student Login (LDAP)")
+    3) <mat-label _ngcontent
+-ng-c3734296934="">Casual 
+Students/Alumni/New 
+Admission/Guest 
+Login</mat-label> aka 
+get_by_role("button", 
+name="Casual 
+Students/Alumni/New")
+
+Call log:
+  - waiting for 
+get_by_text("Student")
+
+Navigating to https://qa.appedo.com:9779/...
+Page loaded.
+Clicking 'Student' login...
+Error during login: Locator.click: Error: strict mode violation: get_by_text("Student") resolved to 3 elements:
+    1) <span _ngcontent-ng-c3734296934="">Student/Staff Services Portal</span> aka get_by_text("Student/Staff Services Portal")
+    2) <mat-label _ngcontent-ng-c3734296934="">Student Login (LDAP)</mat-label> aka get_by_role("button", name="Student Login (LDAP)")
+    3) <mat-label _ngcontent-ng-c3734296934="">Casual Students/Alumni/New Admission/Guest Login</mat-label> aka get_by_role("button", name="Casual Students/Alumni/New")
+
+Call log:
+  - waiting for get_by_text("Student")
+
+Browser will close in 10 seconds...
